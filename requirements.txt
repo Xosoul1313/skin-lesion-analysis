@@ -1,0 +1,10 @@
+# The notebook was written and run in Google Colab, which already has all of these.
+# To run it (or the scripts in extra_checks/) elsewhere:
+numpy>=2.0               # the notebook imports from numpy._core, which exists from NumPy 2.0
+pandas
+matplotlib
+opencv-python
+scikit-image
+scikit-learn==1.6.1      # reproduces the notebook's results exactly; newer versions give
+                         # slightly different Random Forest and Gradient Boosting models
+tqdm

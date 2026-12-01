@@ -1,0 +1,62 @@
+{
+  "SVM": {
+    "accuracy": 0.797016515716569,
+    "malignant_precision": 0.48869565217391303,
+    "malignant_recall": 0.7635869565217391,
+    "malignant_f1": 0.5959703075291622,
+    "auc": 0.8633362866280578,
+    "confusion_matrix": [
+      [
+        1215,
+        294
+      ],
+      [
+        87,
+        281
+      ]
+    ],
+    "seconds": 15.2
+  },
+  "Random Forest": {
+    "accuracy": 0.813532232285562,
+    "malignant_precision": 0.5240641711229946,
+    "malignant_recall": 0.532608695652174,
+    "malignant_f1": 0.5283018867924528,
+    "auc": 0.830819431238655,
+    "confusion_matrix": [
+      [
+        1331,
+        178
+      ],
+      [
+        172,
+        196
+      ]
+    ],
+    "seconds": 1.7
+  },
+  "Gradient Boosting": {
+    "accuracy": 0.83697389451252,
+    "malignant_precision": 0.6396396396396397,
+    "malignant_recall": 0.3858695652173913,
+    "malignant_f1": 0.48135593220338985,
+    "auc": 0.8373743048952661,
+    "confusion_matrix": [
+      [
+        1429,
+        80
+      ],
+      [
+        226,
+        142
+      ]
+    ],
+    "seconds": 23.6
+  },
+  "lesion_overlap": {
+    "test_images": 1877,
+    "test_images_whose_lesion_is_also_in_train": 734,
+    "share": 0.39104954714970697,
+    "unique_lesions_in_features": 6998
+  }
+}
